@@ -576,6 +576,8 @@ footer {
   </style>
 </head>
 <body>
+
+
 <header class="main-header">
   <a class="logo" href="#home">
     Gebeta<span>🇪🇹</span>
@@ -612,8 +614,10 @@ footer {
 
   <a class="sell-header-btn" href="#sell">＋ SELL</a>
 </header>
-  <main>
-  <section class="hero jiji-hero" id="home">
+
+<main>
+
+<section class="hero jiji-hero" id="home">
 
   <div class="jiji-hero-left">
     <span>🇪🇹 GEBETA MARKETPLACE</span>
@@ -622,20 +626,30 @@ footer {
   </div>
 
   <div class="jiji-hero-center">
-    <h2>Find Anything on Gebeta</h2>
+
+    <h2>What are you looking for?</h2>
 
     <div class="jiji-search">
+
+      <select class="jiji-location" aria-label="Select location">
+        <option value="all">All Ethiopia</option>
+        <option value="addis">Addis Ababa</option>
+      </select>
+
       <input
         id="searchInput"
         type="search"
-        placeholder="What are you looking for?"
+        placeholder="I am looking for..."
       >
+
       <button type="button" onclick="searchProducts()">
-        🔍 Search
+        🔍
       </button>
+
     </div>
 
-    <p>Search products, digital goods and services</p>
+    <p>Find products, services and great deals on Gebeta.</p>
+
   </div>
 
   <div class="jiji-hero-right">
@@ -645,29 +659,70 @@ footer {
   </div>
 
 </section>
-  <section class="market-layout" id="advertisement">
 
-  <!-- LEFT: CATEGORIES -->
+<!-- JIJI SHORTCUTS -->
+<div class="jiji-shortcuts">
+
+  <a href="#shop" class="jiji-shortcut intelligence">
+    🔎 Niche Intelligence
+  </a>
+
+  <a href="#sell" class="jiji-shortcut how-to-sell">
+    🛍️ How to sell
+  </a>
+
+</div>
+
+<section class="market-layout" id="advertisement">
+
   <aside class="market-sidebar">
+
     <h2>Browse Categories</h2>
 
     <div class="market-category-list">
 
-      <a href="#shop" onclick="filterCategory('Clothing'); return false;">👕 Clothing</a>
+      <a href="#sell" class="category-post">
+        <span class="category-icon">＋</span>
+        <span>Post ad</span>
+      </a>
 
-      <a href="#shop" onclick="filterCategory('Shoes'); return false;">👟 Shoes</a>
+      <a href="#shop" onclick="filterCategory('All'); return false;">
+        <span class="category-icon">🔥</span>
+        <span>Trending</span>
+      </a>
 
-      <a href="#shop" onclick="filterCategory('Electronics'); return false;">📱 Electronics</a>
+      <a href="#shop" onclick="filterCategory('Clothing'); return false;">
+        <span class="category-icon">👕</span>
+        <span>Clothing</span>
+      </a>
 
-      <a href="#shop" onclick="filterCategory('Home Goods'); return false;">🏠 Home Goods</a>
+      <a href="#shop" onclick="filterCategory('Shoes'); return false;">
+        <span class="category-icon">👟</span>
+        <span>Shoes</span>
+      </a>
 
-      <a href="#shop" onclick="filterCategory('Digital'); return false;">📚 Digital</a>
+      <a href="#shop" onclick="filterCategory('Electronics'); return false;">
+        <span class="category-icon">📱</span>
+        <span>Electronics</span>
+      </a>
 
-      <a href="#shop" onclick="filterCategory('Services'); return false;">💻 Services</a>
+      <a href="#shop" onclick="filterCategory('Home Goods'); return false;">
+        <span class="category-icon">🏠</span>
+        <span>Home Goods</span>
+      </a>
 
-      <a href="#shop" onclick="filterCategory('All'); return false;">🛍️ All Products</a>
+      <a href="#shop" onclick="filterCategory('Digital'); return false;">
+        <span class="category-icon">📚</span>
+        <span>Digital</span>
+      </a>
+
+      <a href="#shop" onclick="filterCategory('Services'); return false;">
+        <span class="category-icon">🛠️</span>
+        <span>Services</span>
+      </a>
 
     </div>
+
   </aside>
 
   <!-- CENTER: PROMOTION -->
@@ -1092,7 +1147,7 @@ if (category !== 'Digital') {
     if (uploadError) {
       message.textContent = 'Photo upload error: ' + uploadError.message;
       return;
-    }
+    }ቨ፣ቨ
 
     const { data } = supabaseClient
       .storage
