@@ -950,40 +950,74 @@ footer {
   </aside>
 
 </section>
-    <section class="section" id="shop">
-      <div class="section-head"><div><h2>Featured Products</h2><p class="muted">Discover products from local sellers</p></div><a href="#shop">View all →</a></div>
-      <div class="product-filters" style="display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;">
-  <input
-    type="number"
-    id="minPrice"
-    placeholder="Minimum Price (ETB)"
-    min="0"
-    style="padding:12px;max-width:180px;"
-  >
+    
+<section class="section" id="shop" style="background:#fff;">
 
-  <input
-    type="number"
-    id="maxPrice"
-    placeholder="Maximum Price (ETB)"
-    min="0"
-    style="padding:12px;max-width:180px;"
-  >
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;">
 
-  <input
-    type="text"
-    id="locationFilter"
-    placeholder="Search by City / Area"
-    style="padding:12px;max-width:200px;"
-  >
+    <div>
+      <p style="color:#087a3e;font-size:12px;font-weight:bold;margin-bottom:5px;">
+        🇪🇹 GEBETA MARKETPLACE
+      </p>
 
-  <button type="button" onclick="clearProductFilters()">
-    Clear Filters
-  </button>
-</div>
-<div class="product-grid" id="otherGrid"></div>
-       <p id="noResults" style="display:none;margin-top:20px;color:#777">No products found.</p>
-    </section>
+      <h2 style="font-size:24px;color:#26352c;">
+        Featured Products
+      </h2>
 
+      <p style="color:#6b7280;margin-top:5px;">
+        Discover products from local sellers
+      </p>
+    </div>
+
+    <a href="#shop"
+       style="color:#087a3e;text-decoration:none;font-weight:bold;border:1px solid #087a3e;border-radius:8px;padding:9px 13px;">
+      View all →
+    </a>
+
+  </div>
+
+  <div class="product-filters"
+       style="display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;">
+
+    <input
+      type="number"
+      id="minPrice"
+      placeholder="Minimum Price (ETB)"
+      min="0"
+      style="padding:12px;flex:1;min-width:130px;max-width:220px;"
+    >
+
+    <input
+      type="number"
+      id="maxPrice"
+      placeholder="Maximum Price (ETB)"
+      min="0"
+      style="padding:12px;flex:1;min-width:130px;max-width:220px;"
+    >
+
+    <input
+      type="text"
+      id="locationFilter"
+      placeholder="Search by City / Area"
+      style="padding:12px;flex:1;min-width:130px;max-width:220px;"
+    >
+
+    <button
+      type="button"
+      onclick="clearProductFilters()"
+      style="padding:12px 18px;background:#087a3e;color:white;border:0;border-radius:8px;font-weight:bold;">
+      Clear Filters
+    </button>
+
+  </div>
+
+  <div class="product-grid" id="otherGrid"></div>
+
+  <p id="noResults" style="display:none;margin-top:20px;color:#777;">
+    No products found.
+  </p>
+
+</section>
     <section class="section" id="digital">
       <div class="banner">
       <div>
