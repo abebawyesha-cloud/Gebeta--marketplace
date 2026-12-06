@@ -1045,42 +1045,40 @@ footer {
     </a>
 
   </div>
+<div class="product-filters"
+     style="display:flex;flex-wrap:wrap;gap:12px;margin:22px 0;padding:15px;background:#f5f9f6;border:1px solid #e5eee8;border-radius:14px;">
 
-  <div class="product-filters"
-       style="display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;">
+  <input
+    type="number"
+    id="minPrice"
+    placeholder="Minimum Price (ETB)"
+    min="0"
+    style="padding:13px;flex:1;min-width:130px;border:1px solid #dce6df;border-radius:9px;font-size:14px;outline:none;"
+  >
 
-    <input
-      type="number"
-      id="minPrice"
-      placeholder="Minimum Price (ETB)"
-      min="0"
-      style="padding:12px;flex:1;min-width:130px;max-width:220px;"
-    >
+  <input
+    type="number"
+    id="maxPrice"
+    placeholder="Maximum Price (ETB)"
+    min="0"
+    style="padding:13px;flex:1;min-width:130px;border:1px solid #dce6df;border-radius:9px;font-size:14px;outline:none;"
+  >
 
-    <input
-      type="number"
-      id="maxPrice"
-      placeholder="Maximum Price (ETB)"
-      min="0"
-      style="padding:12px;flex:1;min-width:130px;max-width:220px;"
-    >
+  <input
+    type="text"
+    id="locationFilter"
+    placeholder="Search by City / Area"
+    style="padding:13px;flex:1;min-width:150px;border:1px solid #dce6df;border-radius:9px;font-size:14px;outline:none;"
+  >
 
-    <input
-      type="text"
-      id="locationFilter"
-      placeholder="Search by City / Area"
-      style="padding:12px;flex:1;min-width:130px;max-width:220px;"
-    >
+  <button
+    type="button"
+    onclick="clearProductFilters()"
+    style="padding:13px 18px;background:#087a3e;color:white;border:0;border-radius:9px;font-weight:bold;font-size:14px;cursor:pointer;">
+    Clear Filters
+  </button>
 
-    <button
-      type="button"
-      onclick="clearProductFilters()"
-      style="padding:12px 18px;background:#087a3e;color:white;border:0;border-radius:8px;font-weight:bold;">
-      Clear Filters
-    </button>
-
-  </div>
-
+</div>
   <div class="product-grid" id="otherGrid"></div>
 
   <p id="noResults" style="display:none;margin-top:20px;color:#777;">
