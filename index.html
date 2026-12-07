@@ -1901,62 +1901,31 @@ alert(
 
   info.appendChild(promoteButton);
 } 
+// SHOW ALL PRODUCTS IN FEATURED PRODUCTS
+const featuredGrid = document.getElementById('otherGrid');
+
+if (featuredGrid) {
+  featuredGrid.append(card);
+}
+
+// ALSO SHOW PRODUCT IN ITS CATEGORY
 const categoryName = (product.category || '').toLowerCase();
 
 let targetGrid = null;
 
-if (
-  categoryName.includes('digital') ||
-  categoryName.includes('ዲጂታል')
-) {
+if (categoryName.includes('digital') || categoryName.includes('ዲጂታል')) {
   targetGrid = digitalProductGrid;
-
-} else if (
-  categoryName.includes('service') ||
-  categoryName.includes('አገልግሎት')
-) {
+} else if (categoryName.includes('service') || categoryName.includes('አገልግሎት')) {
   targetGrid = serviceGrid;
-
-} else if (
-  categoryName.includes('clothing') ||
-  categoryName.includes('ልብስ')
-) {
+} else if (categoryName.includes('clothing') || categoryName.includes('ልብስ')) {
   targetGrid = clothingGrid;
-
-} else if (
-  categoryName.includes('shoes') ||
-  categoryName.includes('ጫማ')
-) {
+} else if (categoryName.includes('shoes') || categoryName.includes('ጫማ')) {
   targetGrid = shoesGrid;
-
-} else if (
-  categoryName.includes('electronics') ||
-  categoryName.includes('ኤሌክትሮኒክ')
-) {
+} else if (categoryName.includes('electronics') || categoryName.includes('ኤሌክትሮኒክ')) {
   targetGrid = electronicsGrid;
-
-} else if (
-  categoryName.includes('home goods') ||
-  categoryName.includes('home') ||
-  categoryName.includes('የቤት')
-) {
+} else if (categoryName.includes('home goods') || categoryName.includes('home') || categoryName.includes('የቤት')) {
   targetGrid = homeGoodsGrid;
-
-} else {
-  targetGrid = otherGrid;
 }
-
-if (targetGrid) {
-  if (product.is_featured) {
-    targetGrid.prepend(card);
-  } else {
-    targetGrid.append(card);
-  }
-}
-
-  });
-}
-  
 // ALL PRODUCT GRIDS
 [
   'clothingGrid',
