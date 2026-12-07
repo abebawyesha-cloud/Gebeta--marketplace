@@ -1118,57 +1118,96 @@ footer {
     </button>
   </div>
 </section>
-    <section class="section" id="sell">
+  <!-- SELL SECTION -->
+<section class="section" id="sell">
   <div class="container">
-    <h2>Start Selling on Gebeta</h2>
-    <p>Register your product and reach customers across Ethiopia.</p>
 
-    <form id="productForm">
-      <input type="text" id="productTitle" placeholder="Product Name" required>
+    <div style="max-width:650px;margin:0 auto;background:#fff;padding:25px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.08);">
 
-      <textarea id="productDescription" placeholder="Product Description" required></textarea>
-      <input type="file" id="productImages" accept="image/jpeg,image/png,image/webp" multiple>
-<select id="productCategory" required
-  onchange="document.getElementById('digitalFileBox').style.display = this.value === 'Digital' ? 'block' : 'none';">
-        <option value="">Select Category</option>
-        <option value="Clothing">Clothing</option>
-        <option value="Shoes">Shoes</option>
-        <option value="Electronics">Electronics</option>
-        <option value="Home Goods">Home Goods</option>
-        <option value="Digital">Digital Products</option>
-        <option value="Services">Services</option>
-      </select>
+      <h2 style="text-align:center;color:#087a3e;">Start Selling on Gebeta 🇪🇹</h2>
 
-      <input type="number" id="productPrice" placeholder="Price in ETB" min="1" required>
+      <p style="text-align:center;color:#666;">
+        Register your product and reach customers across Ethiopia.
+      </p>
 
-      <input type="text" id="sellerName" placeholder="Seller Name" required>
+      <form id="productForm">
 
-      <input type="text" id="sellerLocation" placeholder="Your City / Area" required>
+        <input type="text" id="productTitle"
+          placeholder="Product Name" required>
 
-      <input type="tel" id="sellerPhone" placeholder="Phone Number" required>
+        <textarea id="productDescription"
+          placeholder="Product Description" required></textarea>
 
-      <button type="submit" class="header-btn">Publish Product</button>
-    </form>
+        <input type="file" id="productImages"
+          accept="image/jpeg,image/png,image/webp" multiple>
 
-    <p id="formMessage"></p>
-    <div id="digitalFileBox" style="display:none;margin-top:15px;">
-  <label for="digitalFile">Upload Digital Product (PDF, EPUB, ZIP)</label>
-  <input
-    type="file"
-    id="digitalFile"
-    accept=".pdf,.epub,.zip"
-  >
-  <small>Upload your digital product file.</small>
-</div>
+        <select id="productCategory" required
+          onchange="document.getElementById('digitalFileBox').style.display = this.value === 'Digital' ? 'block' : 'none';">
+
+          <option value="">Select Category</option>
+          <option value="Clothing">Clothing</option>
+          <option value="Shoes">Shoes</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Home Goods">Home Goods</option>
+          <option value="Digital">Digital Products</option>
+          <option value="Services">Services</option>
+
+        </select>
+
+        <input type="number" id="productPrice"
+          placeholder="Price in ETB" min="1" required>
+
+        <input type="text" id="sellerName"
+          placeholder="Seller Name" required>
+
+        <input type="text" id="sellerLocation"
+          placeholder="Your City / Area" required>
+
+        <input type="tel" id="sellerPhone"
+          placeholder="Phone Number" required>
+
+        <div id="digitalFileBox"
+          style="display:none;margin-top:15px;">
+
+          <label for="digitalFile">
+            Upload Digital Product (PDF, EPUB, ZIP)
+          </label>
+
+          <input type="file" id="digitalFile"
+            accept=".pdf,.epub,.zip">
+
+          <small>Upload your digital product file.</small>
+
+        </div>
+
+        <button type="submit" class="header-btn"
+          style="width:100%;padding:15px;margin-top:18px;background:#087a3e;color:white;border:0;border-radius:10px;font-size:16px;font-weight:bold;cursor:pointer;">
+
+          ＋ Publish Product
+
+        </button>
+
+      </form>
+
+      <p id="formMessage"></p>
+
+    </div>
   </div>
 </section>
-    <!-- SELLER PACKAGES -->
-<section id="sellerPackages" style="padding:30px;">
-  <h2>💎 Seller Packages</h2>
-  <p>Choose a package to promote your products on Gebeta.</p>
 
-  <div id="sellerPackageList">
-    Loading packages...
+<!-- SELLER PACKAGES -->
+<section id="sellerPackages" style="padding:30px 15px;">
+  <div class="container"
+    style="max-width:900px;margin:auto;text-align:center;">
+
+    <h2>💎 Seller Packages</h2>
+
+    <p>Choose a package to promote your products on Gebeta.</p>
+
+    <div id="sellerPackageList">
+      Loading packages...
+    </div>
+
   </div>
 </section>
     <!-- SELLER INBOX -->
