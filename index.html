@@ -2954,11 +2954,13 @@ console.log('Loading seller packages...');
       console.log('Packages:', packages);
 console.log('Package error:', error);
 
-  if (error) {
-    list.textContent = 'Error: ' + error.message;
-    return;
-  }
+if (error) {
+  list.textContent = 'Error: ' + error.message;
+  console.error('SELLER PACKAGE ERROR:', error);
+  return;
+}
 
+console.log('PACKAGE COUNT:', packages?.length);
   list.innerHTML = '';
 
   if (!packages || packages.length === 0) {
